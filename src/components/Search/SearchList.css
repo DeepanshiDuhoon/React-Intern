@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.search {
+  max-width: 380px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.search h2 {
+  text-align: center;
+  margin-bottom: 14px;
+  color: #1f2937;
+}
+
+/* Inputs */
+.search-input,
+.add-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  margin-bottom: 8px;
+}
+
+.search-input:focus,
+.add-input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* Count */
+.count {
+  font-size: 13px;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+/* List */
+.list {
+  margin-top: 10px;
+}
+
+.name-item {
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* Highlight */
+.highlight {
+  color: #4f46e5;
+}
+
+/* Empty & error */
+.empty {
+  font-size: 13px;
+  color: #6b7280;
+  text-align: center;
+}
+
+.error {
+  font-size: 13px;
+  color: #dc2626;
+  margin-bottom: 6px;
+}
+
+/* Button */
+.add-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #4f46e5;
+}
+
+hr {
+  margin: 18px 0;
+  border: none;
+  border-top: 1px solid #e5e7eb;
+}
+
+.name-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.delete-btn {
+  border: none;
+  background: #ef4444;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+

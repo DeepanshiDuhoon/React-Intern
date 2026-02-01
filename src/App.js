@@ -1,25 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { Component } from "react";
+import TodoApp from "./components/Todo/TodoApp";
+import UserForm from "./components/Form/UserForm";
+import ProgressBar from "./components/Progress/ProgressBar";
+import CountdownTimer from "./components/Timer/CountdownTimer";
+import SearchList from "./components/Search/SearchList";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+class App extends Component {
+  render() {
+    return (
+      <div className="app">
+        <h1>React Intern Assignment</h1>
+
+        <TodoApp />
+        <hr />
+
+        <UserForm />
+        <hr />
+
+        <ProgressBar />
+        <hr />
+
+        <CountdownTimer />
+        <hr />
+
+        <SearchList />
+      </div>
+    );
+  }
 }
 
 export default App;
