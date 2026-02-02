@@ -141,3 +141,14 @@
   color: #dc2626;
 }
 
+.priority.low {
+  color: #22c55e;
+}
+
+.priority.medium {
+  color: #facc15;
+}
+
+.priority.high {
+  color: #ef4444;
+}

@@ -6,7 +6,7 @@
 
 /* Main container */
 .form {
-  max-width: 420px;
+  width: 500px;
   margin: 40px auto;
   padding: 24px;
   background: #ffffff;
